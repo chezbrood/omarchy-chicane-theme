@@ -20,7 +20,7 @@ The download is about 90 MB. Then pick it under Style > Theme, and step through 
 | --- | --- | --- |
 | 01 | `01-vegas-globe` | The same planet turns to rest on Las Vegas |
 | 02 | `02-red-rock` | Red Rock Canyon's escarpment in contour lines, the sun setting behind it |
-| 03 | `03-strip-circuit` | The Las Vegas Strip Circuit in isometric hairline; the Sphere plays the globe, then powers on as a helmet |
+| 03 | `03-strip-circuit` | The Las Vegas Strip Circuit in isometric hairline; the field runs a lap and the Sphere spins a race helmet |
 | 04 | `04-tyre` | A tyre taken apart along its axle, an exploded parts drawing, the three compounds floating off the end |
 | 05 | `05-silver-arrow` | Lights out: a car launching off the grid at night, engraved in line screen |
 | 06 | `06-encore-rooftops` | The Strip from the air after the race, fireworks off the hotel roofs, in dither |
