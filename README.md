@@ -11,7 +11,7 @@ Its light twin is [omarchy-chicane-light-theme](https://github.com/chezbrood/oma
 omarchy theme install https://github.com/chezbrood/omarchy-chicane-theme
 ```
 
-The download is about 70 MB. Then pick it under Style > Theme, and step through the backgrounds with
+The download is about 90 MB. Then pick it under Style > Theme, and step through the backgrounds with
 `Super + Ctrl + W`. Every background plays its intro when you select it, and at login.
 
 ## Backgrounds
